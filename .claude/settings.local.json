@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/nv6.chsurvey/Documents/Jobs/Murphy_Vietnam_3D_OBN/**)",
+      "Bash(python -c ' *)",
+      "Bash(rm -f \"scripts/_test_out.txt\")",
+      "Bash(python generate_svp.py --input \"..\\\\SVP\\\\Triton_XLX9_10082026_raw.xlsx\" --output \"_verify_10082026.txt\")",
+      "Bash(rm -f \"_verify_10082026.txt\")",
+      "Bash(python generate_svp.py --input \"Triton_XLX9_07082026_raw.xlsx\" --output \"_preview_07082026.txt\")",
+      "Bash(python process_svp.py)"
+    ]
+  }
+}
